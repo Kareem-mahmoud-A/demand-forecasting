@@ -1,0 +1,940 @@
+{
+  "assumptions": {
+    "lead_weeks": 2,
+    "service_z": 1.65,
+    "holding_per_unit_week": 0.15,
+    "stockout_penalty_per_unit": 1.0,
+    "residual_weeks": 26
+  },
+  "summary": [
+    {
+      "model": "moving_average_4",
+      "cost_fixed": 1176002.7282272887,
+      "cost_adaptive": 1093839.5417232902,
+      "buffer_fixed": 429192.7057827122,
+      "buffer_adaptive": 295839.5185599606
+    },
+    {
+      "model": "last_week",
+      "cost_fixed": 1205397.280121809,
+      "cost_adaptive": 1223515.950158817,
+      "buffer_fixed": 429192.7057827122,
+      "buffer_adaptive": 358012.96062049054
+    },
+    {
+      "model": "croston",
+      "cost_fixed": 1409724.8905042396,
+      "cost_adaptive": 1410018.5943794278,
+      "buffer_fixed": 429192.7057827122,
+      "buffer_adaptive": 337510.3802475688
+    },
+    {
+      "model": "seasonal_52",
+      "cost_fixed": 1350269.3711220704,
+      "cost_adaptive": 1663486.0074581052,
+      "buffer_fixed": 429192.7057827122,
+      "buffer_adaptive": 498615.62996068504
+    }
+  ],
+  "value_of_best_over_naive_fixed": 0.02438577917775789,
+  "value_of_best_over_naive_adaptive": 0.10598669221982294,
+  "grid": [
+    {
+      "model": "croston",
+      "regime": "adaptive",
+      "lead": 1,
+      "z": 1.0,
+      "cost": 964842.6982865521
+    },
+    {
+      "model": "croston",
+      "regime": "adaptive",
+      "lead": 1,
+      "z": 1.28,
+      "cost": 977040.8928035942
+    },
+    {
+      "model": "croston",
+      "regime": "adaptive",
+      "lead": 1,
+      "z": 1.65,
+      "cost": 1011702.0293647803
+    },
+    {
+      "model": "croston",
+      "regime": "adaptive",
+      "lead": 1,
+      "z": 2.05,
+      "cost": 1066634.7751884507
+    },
+    {
+      "model": "croston",
+      "regime": "adaptive",
+      "lead": 2,
+      "z": 1.0,
+      "cost": 1208744.99025898
+    },
+    {
+      "model": "croston",
+      "regime": "adaptive",
+      "lead": 2,
+      "z": 1.28,
+      "cost": 1291380.1314985494
+    },
+    {
+      "model": "croston",
+      "regime": "adaptive",
+      "lead": 2,
+      "z": 1.65,
+      "cost": 1410018.5943794278
+    },
+    {
+      "model": "croston",
+      "regime": "adaptive",
+      "lead": 2,
+      "z": 2.05,
+      "cost": 1545261.3601158394
+    },
+    {
+      "model": "croston",
+      "regime": "adaptive",
+      "lead": 3,
+      "z": 1.0,
+      "cost": 1606082.5240432462
+    },
+    {
+      "model": "croston",
+      "regime": "adaptive",
+      "lead": 3,
+      "z": 1.28,
+      "cost": 1726859.629934439
+    },
+    {
+      "model": "croston",
+      "regime": "adaptive",
+      "lead": 3,
+      "z": 1.65,
+      "cost": 1890842.5076843842
+    },
+    {
+      "model": "croston",
+      "regime": "adaptive",
+      "lead": 3,
+      "z": 2.05,
+      "cost": 2072966.5396455498
+    },
+    {
+      "model": "croston",
+      "regime": "adaptive",
+      "lead": 4,
+      "z": 1.0,
+      "cost": 2034574.5198624139
+    },
+    {
+      "model": "croston",
+      "regime": "adaptive",
+      "lead": 4,
+      "z": 1.28,
+      "cost": 2181944.1335146204
+    },
+    {
+      "model": "croston",
+      "regime": "adaptive",
+      "lead": 4,
+      "z": 1.65,
+      "cost": 2379615.606346056
+    },
+    {
+      "model": "croston",
+      "regime": "adaptive",
+      "lead": 4,
+      "z": 2.05,
+      "cost": 2595513.1132330466
+    },
+    {
+      "model": "croston",
+      "regime": "fixed",
+      "lead": 1,
+      "z": 1.0,
+      "cost": 873558.0822796889
+    },
+    {
+      "model": "croston",
+      "regime": "fixed",
+      "lead": 1,
+      "z": 1.28,
+      "cost": 886459.3761169881
+    },
+    {
+      "model": "croston",
+      "regime": "fixed",
+      "lead": 1,
+      "z": 1.65,
+      "cost": 930298.0757386277
+    },
+    {
+      "model": "croston",
+      "regime": "fixed",
+      "lead": 1,
+      "z": 2.05,
+      "cost": 1000902.2748234567
+    },
+    {
+      "model": "croston",
+      "regime": "fixed",
+      "lead": 2,
+      "z": 1.0,
+      "cost": 1174488.0174741687
+    },
+    {
+      "model": "croston",
+      "regime": "fixed",
+      "lead": 2,
+      "z": 1.28,
+      "cost": 1269150.5741589216
+    },
+    {
+      "model": "croston",
+      "regime": "fixed",
+      "lead": 2,
+      "z": 1.65,
+      "cost": 1409724.8905042396
+    },
+    {
+      "model": "croston",
+      "regime": "fixed",
+      "lead": 2,
+      "z": 2.05,
+      "cost": 1576037.6590761147
+    },
+    {
+      "model": "croston",
+      "regime": "fixed",
+      "lead": 3,
+      "z": 1.0,
+      "cost": 1610709.9443367622
+    },
+    {
+      "model": "croston",
+      "regime": "fixed",
+      "lead": 3,
+      "z": 1.28,
+      "cost": 1750773.2564273747
+    },
+    {
+      "model": "croston",
+      "regime": "fixed",
+      "lead": 3,
+      "z": 1.65,
+      "cost": 1947939.8277122013
+    },
+    {
+      "model": "croston",
+      "regime": "fixed",
+      "lead": 3,
+      "z": 2.05,
+      "cost": 2171960.4118764866
+    },
+    {
+      "model": "croston",
+      "regime": "fixed",
+      "lead": 4,
+      "z": 1.0,
+      "cost": 2067417.5869782395
+    },
+    {
+      "model": "croston",
+      "regime": "fixed",
+      "lead": 4,
+      "z": 1.28,
+      "cost": 2240932.717527246
+    },
+    {
+      "model": "croston",
+      "regime": "fixed",
+      "lead": 4,
+      "z": 1.65,
+      "cost": 2479436.026973405
+    },
+    {
+      "model": "croston",
+      "regime": "fixed",
+      "lead": 4,
+      "z": 2.05,
+      "cost": 2747367.752051862
+    },
+    {
+      "model": "last_week",
+      "regime": "adaptive",
+      "lead": 1,
+      "z": 1.0,
+      "cost": 786570.8660833001
+    },
+    {
+      "model": "last_week",
+      "regime": "adaptive",
+      "lead": 1,
+      "z": 1.28,
+      "cost": 810260.2563353927
+    },
+    {
+      "model": "last_week",
+      "regime": "adaptive",
+      "lead": 1,
+      "z": 1.65,
+      "cost": 862893.1863745098
+    },
+    {
+      "model": "last_week",
+      "regime": "adaptive",
+      "lead": 1,
+      "z": 2.05,
+      "cost": 937745.0818495015
+    },
+    {
+      "model": "last_week",
+      "regime": "adaptive",
+      "lead": 2,
+      "z": 1.0,
+      "cost": 1005787.873148391
+    },
+    {
+      "model": "last_week",
+      "regime": "adaptive",
+      "lead": 2,
+      "z": 1.28,
+      "cost": 1094915.8254046435
+    },
+    {
+      "model": "last_week",
+      "regime": "adaptive",
+      "lead": 2,
+      "z": 1.65,
+      "cost": 1223515.950158817
+    },
+    {
+      "model": "last_week",
+      "regime": "adaptive",
+      "lead": 2,
+      "z": 2.05,
+      "cost": 1371627.5682702844
+    },
+    {
+      "model": "last_week",
+      "regime": "adaptive",
+      "lead": 3,
+      "z": 1.0,
+      "cost": 1331237.413457715
+    },
+    {
+      "model": "last_week",
+      "regime": "adaptive",
+      "lead": 3,
+      "z": 1.28,
+      "cost": 1456573.0711190177
+    },
+    {
+      "model": "last_week",
+      "regime": "adaptive",
+      "lead": 3,
+      "z": 1.65,
+      "cost": 1630081.2345056557
+    },
+    {
+      "model": "last_week",
+      "regime": "adaptive",
+      "lead": 3,
+      "z": 2.05,
+      "cost": 1823396.7711373188
+    },
+    {
+      "model": "last_week",
+      "regime": "adaptive",
+      "lead": 4,
+      "z": 1.0,
+      "cost": 1671806.0168086365
+    },
+    {
+      "model": "last_week",
+      "regime": "adaptive",
+      "lead": 4,
+      "z": 1.28,
+      "cost": 1825097.8342365874
+    },
+    {
+      "model": "last_week",
+      "regime": "adaptive",
+      "lead": 4,
+      "z": 1.65,
+      "cost": 2032572.3165578055
+    },
+    {
+      "model": "last_week",
+      "regime": "adaptive",
+      "lead": 4,
+      "z": 2.05,
+      "cost": 2261153.6523104473
+    },
+    {
+      "model": "last_week",
+      "regime": "fixed",
+      "lead": 1,
+      "z": 1.0,
+      "cost": 724557.0631774879
+    },
+    {
+      "model": "last_week",
+      "regime": "fixed",
+      "lead": 1,
+      "z": 1.28,
+      "cost": 742461.1724847624
+    },
+    {
+      "model": "last_week",
+      "regime": "fixed",
+      "lead": 1,
+      "z": 1.65,
+      "cost": 795049.7249683931
+    },
+    {
+      "model": "last_week",
+      "regime": "fixed",
+      "lead": 1,
+      "z": 2.05,
+      "cost": 874897.8813934146
+    },
+    {
+      "model": "last_week",
+      "regime": "fixed",
+      "lead": 2,
+      "z": 1.0,
+      "cost": 972510.507121666
+    },
+    {
+      "model": "last_week",
+      "regime": "fixed",
+      "lead": 2,
+      "z": 1.28,
+      "cost": 1064939.743950536
+    },
+    {
+      "model": "last_week",
+      "regime": "fixed",
+      "lead": 2,
+      "z": 1.65,
+      "cost": 1205397.280121809
+    },
+    {
+      "model": "last_week",
+      "regime": "fixed",
+      "lead": 2,
+      "z": 2.05,
+      "cost": 1372274.798310156
+    },
+    {
+      "model": "last_week",
+      "regime": "fixed",
+      "lead": 3,
+      "z": 1.0,
+      "cost": 1316888.1450777154
+    },
+    {
+      "model": "last_week",
+      "regime": "fixed",
+      "lead": 3,
+      "z": 1.28,
+      "cost": 1453819.4546581847
+    },
+    {
+      "model": "last_week",
+      "regime": "fixed",
+      "lead": 3,
+      "z": 1.65,
+      "cost": 1647676.5394469849
+    },
+    {
+      "model": "last_week",
+      "regime": "fixed",
+      "lead": 3,
+      "z": 2.05,
+      "cost": 1870721.394239873
+    },
+    {
+      "model": "last_week",
+      "regime": "fixed",
+      "lead": 4,
+      "z": 1.0,
+      "cost": 1675991.1743567993
+    },
+    {
+      "model": "last_week",
+      "regime": "fixed",
+      "lead": 4,
+      "z": 1.28,
+      "cost": 1844681.717128674
+    },
+    {
+      "model": "last_week",
+      "regime": "fixed",
+      "lead": 4,
+      "z": 1.65,
+      "cost": 2080125.420241783
+    },
+    {
+      "model": "last_week",
+      "regime": "fixed",
+      "lead": 4,
+      "z": 2.05,
+      "cost": 2347524.982196782
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "adaptive",
+      "lead": 1,
+      "z": 1.0,
+      "cost": 762683.3433439033
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "adaptive",
+      "lead": 1,
+      "z": 1.28,
+      "cost": 775390.1866306672
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "adaptive",
+      "lead": 1,
+      "z": 1.65,
+      "cost": 809380.1591450239
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "adaptive",
+      "lead": 1,
+      "z": 2.05,
+      "cost": 860518.5976033035
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "adaptive",
+      "lead": 2,
+      "z": 1.0,
+      "cost": 918573.4714280916
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "adaptive",
+      "lead": 2,
+      "z": 1.28,
+      "cost": 990660.4215239085
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "adaptive",
+      "lead": 2,
+      "z": 1.65,
+      "cost": 1093839.5417232902
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "adaptive",
+      "lead": 2,
+      "z": 2.05,
+      "cost": 1212418.1528151727
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "adaptive",
+      "lead": 3,
+      "z": 1.0,
+      "cost": 1205040.923046455
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "adaptive",
+      "lead": 3,
+      "z": 1.28,
+      "cost": 1308491.5549319074
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "adaptive",
+      "lead": 3,
+      "z": 1.65,
+      "cost": 1449973.8187089374
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "adaptive",
+      "lead": 3,
+      "z": 2.05,
+      "cost": 1607246.1909065256
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "adaptive",
+      "lead": 4,
+      "z": 1.0,
+      "cost": 1513291.748102336
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "adaptive",
+      "lead": 4,
+      "z": 1.28,
+      "cost": 1639330.425646423
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "adaptive",
+      "lead": 4,
+      "z": 1.65,
+      "cost": 1809325.3820577185
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "adaptive",
+      "lead": 4,
+      "z": 2.05,
+      "cost": 1996167.70767328
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "fixed",
+      "lead": 1,
+      "z": 1.0,
+      "cost": 709387.3097086691
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "fixed",
+      "lead": 1,
+      "z": 1.28,
+      "cost": 732331.5503349688
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "fixed",
+      "lead": 1,
+      "z": 1.65,
+      "cost": 786160.402887005
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "fixed",
+      "lead": 1,
+      "z": 2.05,
+      "cost": 865807.2664994108
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "fixed",
+      "lead": 2,
+      "z": 1.0,
+      "cost": 936811.2942200946
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "fixed",
+      "lead": 2,
+      "z": 1.28,
+      "cost": 1033870.392656706
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "fixed",
+      "lead": 2,
+      "z": 1.65,
+      "cost": 1176002.7282272887
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "fixed",
+      "lead": 2,
+      "z": 2.05,
+      "cost": 1343192.0463977586
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "fixed",
+      "lead": 3,
+      "z": 1.0,
+      "cost": 1266640.3787748811
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "fixed",
+      "lead": 3,
+      "z": 1.28,
+      "cost": 1405632.873179958
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "fixed",
+      "lead": 3,
+      "z": 1.65,
+      "cost": 1600784.1520481966
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "fixed",
+      "lead": 3,
+      "z": 2.05,
+      "cost": 1823294.8466300664
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "fixed",
+      "lead": 4,
+      "z": 1.0,
+      "cost": 1608885.8651096849
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "fixed",
+      "lead": 4,
+      "z": 1.28,
+      "cost": 1780025.4787605756
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "fixed",
+      "lead": 4,
+      "z": 1.65,
+      "cost": 2016007.851922505
+    },
+    {
+      "model": "moving_average_4",
+      "regime": "fixed",
+      "lead": 4,
+      "z": 2.05,
+      "cost": 2282884.7812996074
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "adaptive",
+      "lead": 1,
+      "z": 1.0,
+      "cost": 1150748.4904421417
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "adaptive",
+      "lead": 1,
+      "z": 1.28,
+      "cost": 1165011.9963990876
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "adaptive",
+      "lead": 1,
+      "z": 1.65,
+      "cost": 1214986.7380686174
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "adaptive",
+      "lead": 1,
+      "z": 2.05,
+      "cost": 1299185.0824441826
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "adaptive",
+      "lead": 2,
+      "z": 1.0,
+      "cost": 1442910.3411399878
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "adaptive",
+      "lead": 2,
+      "z": 1.28,
+      "cost": 1523741.803726566
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "adaptive",
+      "lead": 2,
+      "z": 1.65,
+      "cost": 1663486.0074581052
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "adaptive",
+      "lead": 2,
+      "z": 2.05,
+      "cost": 1842234.1593529393
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "adaptive",
+      "lead": 3,
+      "z": 1.0,
+      "cost": 1808792.299813345
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "adaptive",
+      "lead": 3,
+      "z": 1.28,
+      "cost": 1937912.3539758627
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "adaptive",
+      "lead": 3,
+      "z": 1.65,
+      "cost": 2141276.605212
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "adaptive",
+      "lead": 3,
+      "z": 2.05,
+      "cost": 2388209.2269776524
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "adaptive",
+      "lead": 4,
+      "z": 1.0,
+      "cost": 2190851.3482379024
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "adaptive",
+      "lead": 4,
+      "z": 1.28,
+      "cost": 2360174.679228563
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "adaptive",
+      "lead": 4,
+      "z": 1.65,
+      "cost": 2616357.316095571
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "adaptive",
+      "lead": 4,
+      "z": 2.05,
+      "cost": 2917265.5957862106
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "fixed",
+      "lead": 1,
+      "z": 1.0,
+      "cost": 961611.6911202236
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "fixed",
+      "lead": 1,
+      "z": 1.28,
+      "cost": 940502.7029615529
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "fixed",
+      "lead": 1,
+      "z": 1.65,
+      "cost": 950100.5528853175
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "fixed",
+      "lead": 1,
+      "z": 2.05,
+      "cost": 996269.2628624627
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "fixed",
+      "lead": 2,
+      "z": 1.0,
+      "cost": 1216494.8439942624
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "fixed",
+      "lead": 2,
+      "z": 1.28,
+      "cost": 1257401.0668009904
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "fixed",
+      "lead": 2,
+      "z": 1.65,
+      "cost": 1350269.3711220704
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "fixed",
+      "lead": 2,
+      "z": 2.05,
+      "cost": 1483607.5113663634
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "fixed",
+      "lead": 3,
+      "z": 1.0,
+      "cost": 1557524.6368804541
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "fixed",
+      "lead": 3,
+      "z": 1.28,
+      "cost": 1643257.074253322
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "fixed",
+      "lead": 3,
+      "z": 1.65,
+      "cost": 1794882.883186776
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "fixed",
+      "lead": 3,
+      "z": 2.05,
+      "cost": 1992972.1763230416
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "fixed",
+      "lead": 4,
+      "z": 1.0,
+      "cost": 1920782.9940758736
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "fixed",
+      "lead": 4,
+      "z": 1.28,
+      "cost": 2042679.099440582
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "fixed",
+      "lead": 4,
+      "z": 1.65,
+      "cost": 2243140.02594332
+    },
+    {
+      "model": "seasonal_52",
+      "regime": "fixed",
+      "lead": 4,
+      "z": 2.05,
+      "cost": 2492902.47306284
+    }
+  ],
+  "buffer_reduction_share": 0.31070702140558853
+}

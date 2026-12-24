@@ -1,0 +1,72 @@
+{
+  "horizons": 13,
+  "info": {
+    "weeks": 106,
+    "first_week": "2009-11-30",
+    "last_week": "2011-12-05",
+    "skus_in_scope": 3983,
+    "skus_seen": 4877,
+    "zero_share": 0.5470040123354445,
+    "rows": 422198,
+    "cancellation_lines_all": 19494,
+    "cancelled_units_all": 490992.0
+  },
+  "summary": [
+    {
+      "model": "perfect_foresight",
+      "sku_wape": 0.0,
+      "family_wape": 0.0,
+      "nonzero_wape": 0.0,
+      "cost": 1149717.1762762887,
+      "bias": 0.0
+    },
+    {
+      "model": "moving_average_4",
+      "sku_wape": 0.6709558718032631,
+      "family_wape": 0.46030857442992723,
+      "nonzero_wape": 0.637265874686483,
+      "cost": 1176002.7282272887,
+      "bias": -18659.51923076923
+    },
+    {
+      "model": "boosted",
+      "sku_wape": 0.711995303003991,
+      "family_wape": 0.49162109205260435,
+      "nonzero_wape": 0.6423410493786108,
+      "cost": 1204316.020451629,
+      "bias": -11680.152490015553
+    },
+    {
+      "model": "family_then_split",
+      "sku_wape": 0.7120705367993061,
+      "family_wape": 0.4581926204706885,
+      "nonzero_wape": 0.6879633076227828,
+      "cost": 1170024.6998213648,
+      "bias": -19504.46153846154
+    },
+    {
+      "model": "last_week",
+      "sku_wape": 0.7719423120205862,
+      "family_wape": 0.5410529090660006,
+      "nonzero_wape": 0.7463832788993862,
+      "cost": 1205397.280121809,
+      "bias": -10348.76923076923
+    },
+    {
+      "model": "croston",
+      "sku_wape": 1.1152588058726127,
+      "family_wape": 0.7819247158140625,
+      "nonzero_wape": 0.6898950973982818,
+      "cost": 1409724.8905042396,
+      "bias": 40890.20890430424
+    },
+    {
+      "model": "seasonal_52",
+      "sku_wape": 1.2306159052463839,
+      "family_wape": 0.842471505150995,
+      "nonzero_wape": 1.053006988852436,
+      "cost": 1350269.3711220704,
+      "bias": 7006.615384615385
+    }
+  ]
+}

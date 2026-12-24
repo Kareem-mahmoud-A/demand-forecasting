@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "title": "Demand forecasting and stock policy on Online Retail II",
+  "source": "UCI Machine Learning Repository, dataset 502 (Online Retail II)",
+  "licence": "CC BY 4.0",
+  "url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+  "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "weeks": 106,
+  "firstWeek": "2009-11-30",
+  "lastWeek": "2011-12-05",
+  "skus": 3983,
+  "horizons": 13
+ },
+ "headline": {
+  "fixedSigmaValue": 0.02438577917775789,
+  "adaptiveSigmaValue": 0.10598669221982294,
+  "bufferReduction": 0.31070702140558853,
+  "ma4SkuWape": 0.6709558718032631,
+  "boostedSkuWape": 0.711995303003991,
+  "crostonSkuWape": 1.1152588058726127,
+  "lastWeekSkuWape": 0.7719423120205862,
+  "familyWape": 0.46030857442992723,
+  "zeroShare": 0.5470040123354445,
+  "returnedShare": 0.04227294860120403
+ },
+ "models": [
+  {
+   "name": "moving_average_4",
+   "skuWape": 0.6709558718032631,
+   "familyWape": 0.46030857442992723,
+   "nonzeroWape": 0.637265874686483,
+   "costFixed": 1176002.7282272887,
+   "costAdaptive": 1093839.5417232902,
+   "bufferAdaptive": 295839.5185599606
+  },
+  {
+   "name": "family_then_split",
+   "skuWape": 0.7120705367993061,
+   "familyWape": 0.4581926204706885,
+   "nonzeroWape": 0.6879633076227828,
+   "costFixed": 1170024.6998213648,
+   "costAdaptive": null,
+   "bufferAdaptive": null
+  },
+  {
+   "name": "boosted",
+   "skuWape": 0.711995303003991,
+   "familyWape": 0.49162109205260435,
+   "nonzeroWape": 0.6423410493786108,
+   "costFixed": 1204316.020451629,
+   "costAdaptive": null,
+   "bufferAdaptive": null
+  },
+  {
+   "name": "last_week",
+   "skuWape": 0.7719423120205862,
+   "familyWape": 0.5410529090660006,
+   "nonzeroWape": 0.7463832788993862,
+   "costFixed": 1205397.280121809,
+   "costAdaptive": 1223515.950158817,
+   "bufferAdaptive": 358012.96062049054
+  },
+  {
+   "name": "croston",
+   "skuWape": 1.1152588058726127,
+   "familyWape": 0.7819247158140625,
+   "nonzeroWape": 0.6898950973982818,
+   "costFixed": 1409724.8905042396,
+   "costAdaptive": 1410018.5943794278,
+   "bufferAdaptive": 337510.3802475688
+  },
+  {
+   "name": "seasonal_52",
+   "skuWape": 1.2306159052463839,
+   "familyWape": 0.842471505150995,
+   "nonzeroWape": 1.053006988852436,
+   "costFixed": 1350269.3711220704,
+   "costAdaptive": 1663486.0074581052,
+   "bufferAdaptive": 498615.62996068504
+  }
+ ],
+ "returns": {
+  "sales_units": 11385792.0,
+  "returned_units": 481311.0,
+  "returned_share_of_sales": 0.04227294860120403
+ },
+ "intermittency": {
+  "share_zero_cells": 0.5470040123354445,
+  "median_nonzero_weeks": 0.4056603773584906,
+  "skus_zero_more_than_half": 2371,
+  "skus_in_scope": 3983
+ }
+}
