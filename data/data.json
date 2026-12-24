@@ -1,0 +1,55 @@
+{
+ "meta": {
+  "title": "Demand forecasting and stock policy on Online Retail II",
+  "source": "UCI Machine Learning Repository, dataset 502 (Online Retail II)",
+  "licence": "CC BY 4.0",
+  "url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+  "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "weeks": 106,
+  "firstWeek": "2009-11-30",
+  "lastWeek": "2011-12-05",
+  "skus": 3983,
+  "horizons": 13
+ },
+ "intermittency": {
+  "share_zero_cells": 0.5470040123354445,
+  "median_nonzero_weeks": 0.4056603773584906,
+  "skus_zero_more_than_half": 2371,
+  "skus_in_scope": 3983
+ },
+ "returns": {
+  "sales_units": 11385792.0,
+  "returned_units": 481311.0,
+  "returned_share_of_sales": 0.04227294860120403
+ },
+ "manifest": {
+  "source": "UCI Machine Learning Repository, dataset 502 (Online Retail II)",
+  "licence": "CC BY 4.0",
+  "url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+  "file": {
+   "name": "online_retail_II.xlsx",
+   "bytes": 45622278,
+   "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980"
+  },
+  "sheets": {
+   "2009-2010": {
+    "rows": 525461,
+    "invoices": 28816,
+    "stock_codes": 4631,
+    "cancellation_rows": 10206,
+    "negative_quantity_rows": 12326,
+    "first": "2009-12-01 07:45:00",
+    "last": "2010-12-09 20:01:00"
+   },
+   "2010-2011": {
+    "rows": 541910,
+    "invoices": 25900,
+    "stock_codes": 4070,
+    "cancellation_rows": 9288,
+    "negative_quantity_rows": 10624,
+    "first": "2010-12-01 08:26:00",
+    "last": "2011-12-09 12:50:00"
+   }
+  }
+ }
+}
